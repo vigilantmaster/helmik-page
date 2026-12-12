@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>File Copy Threaded — Multi-Threaded Windows File Transfer Utility</title>
+  <meta name="description" content="Fast, transparent, multi-threaded file copy utility for Windows. Free forever with zero artificial speed throttling, plus a one-time Pro unlock for storage profiles, Direct I/O, saved presets, dry-run preview, and headless CLI automation." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <img src="logo.png" alt="File Copy Threaded logo" class="brand-logo" width="32" height="32" />
+        <span>File Copy Threaded</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#profiles">Storage Profiles</a>
+        <a href="#compare">Free vs. Pro</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#activate">Activation</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-ghost btn-sm" data-download-link href="#">Download Free</a>
+        <a class="btn btn-primary btn-sm" data-buy-link href="#pricing">Upgrade to Pro</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill">Windows Desktop &bull; .NET Framework 4.8 &bull; One-Time License</div>
+          <h1>Multi-Threaded Transfers Without Artificial Limits.</h1>
+          <p class="lead">
+            Replace slow, fragile Windows Explorer copies with a parallel transfer engine built on transparent performance.
+            Copy only what's new, skip locked files gracefully, and unlock storage-tuned Pro automation when you need it.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" data-download-link href="#">Download Free (Forever)</a>
+            <a class="btn btn-accent btn-lg" data-buy-link href="#pricing">Unlock Pro — <span data-price>$12.99</span></a>
+          </div>
+          <p class="trust-note">
+            No subscriptions. No bandwidth throttling in Free. One-time Pro unlock covers up to 3 Windows PCs and verifies 100% offline.
+          </p>
+        </div>
+
+        <div class="hero-card">
+          <div class="window-bar">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="window-title">File Copy Threaded — Pro</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-row">
+              <span class="mock-label">Source</span>
+              <span class="mock-val">D:\Production\RAW_Footage</span>
+            </div>
+            <div class="mock-row">
+              <span class="mock-label">Destination</span>
+              <span class="mock-val">\\StudioNAS\Archive\2026</span>
+            </div>
+            <div class="mock-row">
+              <span class="mock-label">Auto-Detected Profile</span>
+              <span class="mock-badge">NAS / Local Network (6 threads &bull; 4 MB)</span>
+            </div>
+            <div class="mock-metrics">
+              <div><strong>14,820</strong><span>Files Scanned</span></div>
+              <div><strong>1,412</strong><span>Copied</span></div>
+              <div><strong>13,408</strong><span>Skipped</span></div>
+              <div><strong class="cyan">612.4 MB/s</strong><span>Throughput</span></div>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 84%;"></div>
+            </div>
+            <div class="mock-foot">
+              <span>Incremental sync &bull; SHA-256 verified</span>
+              <span>ETA 00:18</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="container">
+        <div class="pillar-grid">
+          <article class="card">
+            <h3>Never Throttled in Free</h3>
+            <p>
+              The Free tier runs 4 concurrent worker threads with OS-buffered I/O and full hardware speed.
+              No artificial caps, nags, or file-count limits — ever.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Copy Only What's New</h3>
+            <p>
+              Fast metadata comparison evaluates file existence, UTC timestamps, and byte sizes so unchanged files
+              are bypassed immediately on incremental runs.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Graceful Skip-on-Error</h3>
+            <p>
+              Locked handles, permission errors, and long path violations never abort your 2 TB copy. Every skipped item
+              is captured with its exact Win32 error code.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="profiles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Storage-Specific Tuning Profiles (Pro)</h2>
+          <p>One-click hardware presets — or let Pro auto-detect SSD, HDD, NAS, and Cloud Mount targets via native Windows storage APIs.</p>
+        </div>
+
+        <div class="profile-tabs" role="tablist" aria-label="Storage Profiles">
+          <button class="tab-btn active" data-profile="nvme" role="tab" aria-selected="true">NVMe / SSD</button>
+          <button class="tab-btn" data-profile="hdd" role="tab" aria-selected="false">Mechanical HDD</button>
+          <button class="tab-btn" data-profile="nas" role="tab" aria-selected="false">NAS / SMB</button>
+          <button class="tab-btn" data-profile="cloud" role="tab" aria-selected="false">Cloud Mounts</button>
+        </div>
+
+        <div class="profile-panel card">
+          <div class="profile-stats">
+            <div>
+              <span class="stat-label">Worker Threads</span>
+              <strong id="prof-threads">12 (8–16+)</strong>
+            </div>
+            <div>
+              <span class="stat-label">Chunk Buffer</span>
+              <strong id="prof-buffer">2 MB (1–4 MB)</strong>
+            </div>
+            <div>
+              <span class="stat-label">I/O Mode</span>
+              <strong id="prof-io">Unbuffered Direct I/O (&ge; 4 MB)</strong>
+            </div>
+            <div>
+              <span class="stat-label">Retry Policy</span>
+              <strong id="prof-retries">1 retry &bull; 150ms backoff</strong>
+            </div>
+          </div>
+          <p id="prof-desc" class="profile-desc">
+            Maximizes queue depth across multi-channel flash and toggles FILE_FLAG_NO_BUFFERING on large files to prevent OS page-cache thrashing.
+          </p>
+          <div class="cli-box">
+            <code id="prof-cli">copyapp.exe --cli --source "D:\Assets" --dest "E:\NVMeBackup" --profile nvme --verify-sha256</code>
+            <button id="btn-copy-cli" class="btn btn-ghost btn-sm" type="button">Copy CLI</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Free vs. Pro Feature Comparison</h2>
+          <p>Start free today. Upgrade once when you need hardware tuning, saved workflows, dry-run diffs, logs, or headless automation.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Free Tier (Forever)</th>
+                <th class="pro-col">Pro Tier (One-Time Unlock)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Multi-Threaded Copy Engine</td>
+                <td>Included (Safe 4-thread balanced baseline)</td>
+                <td class="pro-col">Included (Full profile &amp; manual 1–64 thread tuning)</td>
+              </tr>
+              <tr>
+                <td>Incremental Sync</td>
+                <td>Included (Timestamp &amp; byte-size diff)</td>
+                <td class="pro-col">Included (Timestamp &amp; byte-size diff)</td>
+              </tr>
+              <tr>
+                <td>Error Handling &amp; Logs</td>
+                <td>Skip-on-error + diagnostic summary</td>
+                <td class="pro-col">Skip-on-error + exportable CSV/UTF-8 logs &amp; SHA-256</td>
+              </tr>
+              <tr>
+                <td>Job Execution</td>
+                <td>Single-run manual queue + drag &amp; drop</td>
+                <td class="pro-col">Unlimited saved presets + exclusion filters + 1-click run</td>
+              </tr>
+              <tr>
+                <td>Storage Optimization Profiles</td>
+                <td>Fixed baseline (4 threads / 1 MB buffer)</td>
+                <td class="pro-col">NVMe/SSD, Mechanical HDD, NAS/SMB, Cloud Mounts</td>
+              </tr>
+              <tr>
+                <td>Manual Thread &amp; Buffer Tuning</td>
+                <td class="muted">Locked</td>
+                <td class="pro-col">Full control (1–64 threads, 64 KB–32 MB, Direct I/O)</td>
+              </tr>
+              <tr>
+                <td>Dry-Run / Preview Mode</td>
+                <td class="muted">Not included</td>
+                <td class="pro-col">Non-destructive diff scan (New, Modified, Unchanged, Inaccessible)</td>
+              </tr>
+              <tr>
+                <td>CLI &amp; Scheduled Automation</td>
+                <td class="muted">Not included</td>
+                <td class="pro-col"><code>copyapp.exe --cli</code>, exit codes 0/1/2 &amp; Task Scheduler export</td>
+              </tr>
+              <tr>
+                <td>Auto-Detect Drive Type (v1.1)</td>
+                <td class="muted">Not included</td>
+                <td class="pro-col">Win32 seek-penalty &amp; network detection + auto-preset</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple, Transparent Pricing</h2>
+          <p>Pay once, own Pro forever. No recurring fees and no always-online DRM.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card card">
+            <div class="tier-tag">Free Forever</div>
+            <div class="price">$0</div>
+            <p class="price-sub">Perpetual base utility for everyday Windows transfers.</p>
+            <ul class="check-list">
+              <li>4-thread parallel copy engine (never throttled)</li>
+              <li>Incremental "copy only what's new" sync</li>
+              <li>Graceful skip-on-error with Win32 diagnostics</li>
+              <li>Drag-and-drop GUI with speed (MB/s) &amp; ETA</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" data-download-link href="#">Download Free</a>
+          </div>
+
+          <div class="price-card card featured">
+            <div class="tier-tag pro-tag">Pro &bull; One-Time Unlock</div>
+            <div class="price"><span data-price>$12.99</span> <span class="price-unit">USD once</span></div>
+            <p class="price-sub">For power users, creators, NAS owners, and sysadmins.</p>
+            <ul class="check-list">
+              <li>Everything in Free, plus all 4 Storage Profiles</li>
+              <li>Manual 1–64 thread slider, 64 KB–32 MB buffers &amp; Direct I/O</li>
+              <li>Unlimited Saved Job Presets &amp; wildcard exclusions</li>
+              <li>Dry-Run Preview, SHA-256 verification &amp; CSV/TXT logs</li>
+              <li>Headless <code>copyapp.exe --cli</code> &amp; Task Scheduler integration</li>
+              <li>Auto-Detect Drive Type (SSD / HDD / NAS / Cloud)</li>
+              <li>Up to 3 Windows PCs &bull; Offline signed JWT license</li>
+            </ul>
+            <a class="btn btn-accent btn-block" data-buy-link href="#">Buy Pro License</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activate" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>How License Activation Works</h2>
+          <p>Privacy-respecting, server-mediated activation that runs 100% offline after setup.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card step">
+            <span class="step-num">1</span>
+            <h3>Purchase via Stripe</h3>
+            <p>Complete your one-time checkout. Our Firebase fulfillment function generates a unique license key and emails it to you immediately.</p>
+          </div>
+          <div class="card step">
+            <span class="step-num">2</span>
+            <h3>Activate Once Online</h3>
+            <p>Click <strong>Upgrade to Pro</strong> in File Copy Threaded and paste your key. The app binds one of your 3 seats using a one-way hardware hash.</p>
+          </div>
+          <div class="card step">
+            <span class="step-num">3</span>
+            <h3>Run 100% Offline</h3>
+            <p>A cryptographically signed RS256 JWT token is saved locally. Future launches verify offline with zero background network calls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 File Copy Threaded. Built for Windows.</span>
+      <div class="footer-links">
+        <a href="https://github.com/vigilantmaster/File-Copy-Threaded" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="#pricing">Upgrade to Pro</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
