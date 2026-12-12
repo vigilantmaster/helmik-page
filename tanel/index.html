@@ -3,124 +3,440 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tanel Helmik — Software Engineer &amp; Developer</title>
-  <meta name="description" content="Portfolio of Tanel Helmik — Software Engineering Technology, desktop utilities, embedded hardware drivers, games, and electrical systems." />
+  <title>Tanel Helmik — Adjunct Professor &amp; Software Engineer</title>
+  <meta name="description" content="Tanel Helmik — Adjunct Professor at Oregon Institute of Technology, Systems Software Developer, USMC Veteran, and creator of File Copy Threaded and ThroneBreaker." />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
   <header class="nav-wrap">
     <div class="container nav">
-      <a href="#top" class="brand">Tanel Helmik</a>
-      <nav class="nav-links">
+      <a href="#top" class="brand">
+        <span class="monogram">TH</span>
+        <span>Tanel Helmik</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#links">Links</a>
+        <a href="#credentials">Education &amp; Certs</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <a class="btn btn-primary btn-sm" href="https://www.linkedin.com/in/tanelhelmik" target="_blank" rel="noopener">LinkedIn &nearr;</a>
     </div>
   </header>
 
-  <main id="top" class="container">
+  <main id="top">
+    <!-- Hero -->
     <section class="hero">
-      <div class="pill">Software Engineering Technology &bull; Portland Metro, OR</div>
-      <h1>Hi, I'm Tanel Helmik.</h1>
-      <p class="lead">
-        Software developer and electrical systems specialist building high-performance Windows desktop utilities,
-        cross-platform tools, embedded hardware drivers, and mobile games.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#projects">View Projects</a>
-        <a class="btn btn-ghost" href="https://github.com/vigilantmaster" target="_blank" rel="noopener">GitHub Profile</a>
-        <!-- Update href below with your exact LinkedIn profile URL -->
-        <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge-row">
+            <span class="pill pill-cyan">Adjunct Professor @ Oregon Tech</span>
+            <span class="pill pill-amber">U.S. Marine Corps Veteran</span>
+            <span class="pill pill-subtle">Gresham, Oregon</span>
+          </div>
+          <h1>Tanel Helmik</h1>
+          <p class="subtitle">Adjunct Professor, Systems Software Developer &amp; Electronics Enthusiast</p>
+          <p class="lead">
+            I enjoy every moment I work with electronics and software. I strive to solve any problem and circumstance
+            that comes my way, never give up on a task until it is complete, and stay excited whenever there is
+            a new technology to learn, build, and teach.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">View Experience</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/tanelhelmik" target="_blank" rel="noopener">LinkedIn Profile</a>
+            <a class="btn btn-ghost" href="https://github.com/vigilantmaster" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="mailto:tanelhelmik@gmail.com">Email Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel card">
+          <div class="panel-header">
+            <div class="avatar-lg">TH</div>
+            <div>
+              <h2>Quick Profile</h2>
+              <span class="muted-sm">Portland / Gresham Metro Area</span>
+            </div>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-box">
+              <strong>7</strong>
+              <span>CS Courses Taught</span>
+            </div>
+            <div class="stat-box">
+              <strong>B.S.</strong>
+              <span>Software Engineering</span>
+            </div>
+            <div class="stat-box">
+              <strong>3</strong>
+              <span>Languages Spoken</span>
+            </div>
+            <div class="stat-box">
+              <strong>4+ yrs</strong>
+              <span>USMC Leadership</span>
+            </div>
+          </div>
+
+          <div class="quick-links">
+            <a href="mailto:tanelhelmik@gmail.com"><span>Email</span><strong>tanelhelmik@gmail.com</strong></a>
+            <a href="tel:+15035457727"><span>Mobile</span><strong>(503) 545-7727</strong></a>
+            <a href="https://www.linkedin.com/in/tanelhelmik" target="_blank" rel="noopener"><span>LinkedIn</span><strong>in/tanelhelmik</strong></a>
+            <a href="https://helmik.page/"><span>Hub</span><strong>helmik.page</strong></a>
+          </div>
+        </aside>
       </div>
     </section>
 
+    <!-- Teaching Spotlight & About -->
     <section id="about" class="section">
-      <h2>About &amp; Background</h2>
-      <div class="card about-grid">
-        <div>
-          <h3>Education &amp; Focus</h3>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Higher Education &amp; Engineering</span>
+          <h2>Teaching at Oregon Institute of Technology</h2>
           <p>
-            B.S. in Software Engineering Technology (Oregon Tech). Focused on systems programming, C#/.NET,
-            Python, Win32 APIs, distributed cloud backends (Firebase &amp; Stripe), and hardware/embedded integration.
+            Teaching computer science and software engineering fundamentals in Wilsonville, Oregon (January 2024 – Present),
+            helping students bridge low-level systems concepts with modern cloud and GUI applications.
           </p>
         </div>
-        <div>
-          <h3>Experience &amp; Craft</h3>
-          <p>
-            Combining hands-on electrical contracting experience (<a href="https://electrical.helmik.page/">Helmik EST</a>)
-            with modern software engineering to ship practical, reliable, zero-bloat tools.
-          </p>
+
+        <div class="card teaching-card">
+          <div class="teaching-top">
+            <div>
+              <h3>Courses Taught</h3>
+              <p class="muted-sm">Oregon Institute of Technology &bull; Wilsonville, OR &bull; Jan 2024 – Present</p>
+            </div>
+            <span class="pill pill-green">Active Faculty</span>
+          </div>
+          <div class="chip-grid">
+            <span class="course-chip">Software Data Structures</span>
+            <span class="course-chip">Cloud Computing</span>
+            <span class="course-chip">Computer Organization</span>
+            <span class="course-chip">Concepts of Programming Languages</span>
+            <span class="course-chip">Intro to Artificial Intelligence</span>
+            <span class="course-chip">C++ II: Pointers, Structs &amp; Intro to Classes</span>
+            <span class="course-chip">GUI Programming</span>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Experience Timeline -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Career History</span>
+          <h2>Professional Experience</h2>
+          <p>Software engineering, higher education teaching, IT administration, client operations, and Marine Corps logistics leadership.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot active"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Adjunct Professor</h3>
+                  <div class="company">Oregon Institute of Technology &bull; Wilsonville, Oregon</div>
+                </div>
+                <span class="date-pill">Jan 2024 – Present</span>
+              </div>
+              <p class="role-desc">
+                Delivering university instruction and lab mentorship across Software Data Structures, Cloud Computing,
+                Computer Organization, Concepts of Programming Languages, Intro to Artificial Intelligence,
+                C++ II (Pointers, Structs, and Intro to Classes), and GUI Programming.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Client Services Manager</h3>
+                  <div class="company">Keen&reg; Healthcare &bull; Portland, Oregon Metropolitan Area</div>
+                </div>
+                <span class="date-pill">Feb 2020 – Mar 2021</span>
+              </div>
+              <ul class="role-list">
+                <li>Coordinated regional delivery and pickup routes across the Portland metro area.</li>
+                <li>Communicated with clients, customer service, and healthcare providers—listening attentively, reading nonverbal cues, and de-escalating complex situations while educating clients on available products and services.</li>
+                <li>Delivered, set up, and instructed clients on durable medical equipment, ensuring complete clarity and safe operation.</li>
+                <li>Trained new client service representatives.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Systems Software Developer</h3>
+                  <div class="company">Oregon Institute of Technology &bull; Research Position</div>
+                </div>
+                <span class="date-pill">Jun 2019 – Dec 2019</span>
+              </div>
+              <ul class="role-list">
+                <li>Developed in <strong>C++</strong>, <strong>C#</strong>, and <strong>Python</strong> on Meta Morph Tools source code to build a virtual test bench for advanced additive manufacturing.</li>
+                <li>Researched, identified, and predicted Fanuc robotic arm programming capabilities and engineering solutions.</li>
+                <li>Created a Python compiler/converter translating coordinate text files into Fanuc robot code files, integrating <strong>Generic Modeling Environment (GME)</strong> parameter storage.</li>
+                <li>Authored developer documentation ensuring clarity and consistent test-performance tracking.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Federal Work Study Teacher Assistant</h3>
+                  <div class="company">Oregon Institute of Technology &bull; Wilsonville, Oregon</div>
+                </div>
+                <span class="date-pill">Nov 2017 – Jun 2019</span>
+              </div>
+              <p class="role-desc">Assisted faculty instructors with grading and coursework support for completed computer software engineering classes.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>IT Administrator &amp; Video Editor</h3>
+                  <div class="company">His Way Family Church &bull; Secunda, Mpumalanga, South Africa</div>
+                </div>
+                <span class="date-pill">Aug 2012 – Nov 2014</span>
+              </div>
+              <ul class="role-list">
+                <li>Managed all user, email, and workstation accounts on <strong>Windows Server 2008 R2</strong> with <strong>Microsoft Exchange</strong>.</li>
+                <li>Handled hardware maintenance, troubleshooting, and repair across 30 computers and advised on all electronics and software purchases.</li>
+                <li>Produced video edits and trained a successor administrator prior to transition.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot veteran"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Load Master</h3>
+                  <div class="company">United States Marine Corps &bull; Camp Pendleton, CA</div>
+                </div>
+                <span class="date-pill">May 2008 – May 2012</span>
+              </div>
+              <ul class="role-list">
+                <li>Supervised, led, and mentored Marine personnel across mission-critical logistics assignments.</li>
+                <li>Tracked equipment inventories and transport requests using computerized tracking and Microsoft Office systems.</li>
+                <li>Calculated payload space requirements, quantities, and vehicle types needed to move equipment safely to designated locations, maintaining clear communication in person and by phone.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3>Earlier Roles — UPS &amp; Target</h3>
+                  <div class="company">Portland, Oregon</div>
+                </div>
+                <span class="date-pill">2006 – 2016</span>
+              </div>
+              <ul class="role-list">
+                <li><strong>UPS</strong> — Preload Package Handler (Nov 2015 – Feb 2016).</li>
+                <li><strong>Target</strong> — Food Service Trainer, training team members in food service operations (Aug 2006 – May 2008).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Software Projects & Policies -->
     <section id="projects" class="section">
-      <h2>Featured Projects</h2>
-      <div class="project-grid">
-        <article class="card project">
-          <div class="tag">Windows &bull; C# / .NET 4.8</div>
-          <h3>File Copy Threaded</h3>
-          <p>
-            High-speed multi-threaded incremental file copy utility featuring Win32 Direct I/O (<code>FILE_FLAG_NO_BUFFERING</code>),
-            storage-specific tuning profiles, drive auto-detection, headless CLI, and offline RS256 licensing.
-          </p>
-          <div class="card-links">
-            <a href="https://intime.helmik.page/">Product Page &rarr;</a>
-            <a href="https://github.com/vigilantmaster/File-Copy-Threaded/releases/latest" target="_blank" rel="noopener">Download</a>
-          </div>
-        </article>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Independent Software &amp; Hardware</span>
+          <h2>Featured Projects</h2>
+          <p>Desktop utilities, games, hardware drivers, and web applications built independently.</p>
+        </div>
 
-        <article class="card project">
-          <div class="tag amber">Game &bull; Mobile / Desktop</div>
-          <h3>ThroneBreaker</h3>
-          <p>
-            A digital card game built around Palace / "Stupid" with custom game rules, AI opponents, and mobile distribution.
-          </p>
-          <div class="card-links">
-            <a href="https://helmik.page/privacypolicythronebreaker.html">Privacy Policy &rarr;</a>
-          </div>
-        </article>
+        <div class="bento-grid">
+          <article class="card project-card">
+            <span class="tag tag-cyan">Windows &bull; C# / .NET 4.8 &bull; Firebase + Stripe</span>
+            <h3>File Copy Threaded</h3>
+            <p>
+              High-speed multi-threaded incremental file transfer utility with storage-specific tuning profiles,
+              Win32 Direct I/O (<code>FILE_FLAG_NO_BUFFERING</code>), drive auto-detection, headless CLI, and offline RS256 Pro licensing.
+            </p>
+            <div class="card-links">
+              <a href="https://intime.helmik.page/">Product Website &rarr;</a>
+              <a href="https://github.com/vigilantmaster/File-Copy-Threaded/releases/latest" target="_blank" rel="noopener">Download v1.0</a>
+            </div>
+          </article>
 
-        <article class="card project">
-          <div class="tag green">Cross-Platform &bull; Networking</div>
-          <h3>Remote View or Control</h3>
-          <p>
-            Cross-platform remote desktop &amp; SHA-256 verified file transfer utility spanning Windows, macOS, Linux, and iOS.
-          </p>
-        </article>
+          <article class="card project-card">
+            <span class="tag tag-amber">Game &bull; Mobile &amp; Desktop</span>
+            <h3>ThroneBreaker</h3>
+            <p>
+              A digital card game based on Palace / &ldquo;Stupid&rdquo; featuring custom card mechanics, AI opponents,
+              and mobile release support.
+            </p>
+            <div class="card-links">
+              <a href="https://helmik.page/privacypolicythronebreaker.html">ThroneBreaker Privacy Policy &rarr;</a>
+            </div>
+          </article>
 
-        <article class="card project">
-          <div class="tag">Raspberry Pi 5 &bull; Python</div>
-          <h3>Sunman SMS0601 LCD Driver</h3>
-          <p>
-            Open-source Python driver, scrolling text engine, GUI, and translated datasheet documentation for the Sunman SMS0601 6-digit serial LCD.
-          </p>
-          <div class="card-links">
-            <a href="https://github.com/vigilantmaster/sunman-sms0601-lcd-pi" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
-          </div>
-        </article>
+          <article class="card project-card">
+            <span class="tag tag-green">Raspberry Pi 5 &bull; Python &bull; Embedded</span>
+            <h3>Sunman SMS0601 LCD Driver</h3>
+            <p>
+              Open-source Python driver, scrolling text engine, desktop GUI, translated datasheet, and full wire protocol
+              documentation for the Sunman SMS0601 6-digit 7-segment serial LCD.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/vigilantmaster/sunman-sms0601-lcd-pi" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <span class="tag tag-purple">Electrical &amp; Cross-Platform</span>
+            <h3>Helmik EST &amp; Remote Tools</h3>
+            <p>
+              Licensed electrical contracting in the Portland Metro area (<a href="https://electrical.helmik.page/">Helmik EST</a>),
+              alongside cross-platform remote control and verified file transfer utilities.
+            </p>
+            <div class="card-links">
+              <a href="https://electrical.helmik.page/">Visit electrical.helmik.page &rarr;</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="links" class="section">
-      <h2>Other Sites &amp; Policies</h2>
-      <div class="card link-list">
-        <a href="https://intime.helmik.page/"><strong>intime.helmik.page</strong> — File Copy Threaded (Free &amp; Pro)</a>
-        <a href="https://electrical.helmik.page/"><strong>electrical.helmik.page</strong> — Helmik EST Electrical Contractor</a>
-        <a href="https://helmik.page/privacypolicythronebreaker.html"><strong>ThroneBreaker Privacy Policy</strong> — helmik.page/privacypolicythronebreaker.html</a>
-        <a href="https://helmik.page/"><strong>helmik.page</strong> — Main Hub</a>
+    <!-- Education, Certifications, Skills & Languages -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Credentials</span>
+          <h2>Education, Certifications &amp; Languages</h2>
+        </div>
+
+        <div class="creds-grid">
+          <div class="card">
+            <h3>Education</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <strong>Oregon Institute of Technology</strong>
+                <span>Bachelor's Degree, Computer Software Engineering</span>
+                <small>2016 – 2019</small>
+              </div>
+              <div class="edu-item">
+                <strong>Mount Hood Community College</strong>
+                <span>Computer Software Engineering</span>
+                <small>2015 – 2016</small>
+              </div>
+              <div class="edu-item">
+                <strong>E-Careers</strong>
+                <span>CompTIA A+ Study</span>
+                <small>2013 – 2014</small>
+              </div>
+              <div class="edu-item">
+                <strong>ITT Technical Institute</strong>
+                <span>Computer Engineering and Electronics Technology</span>
+                <small>2007 – 2008</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>Penetration Testing: Advanced Kali Linux</li>
+              <li>Unreal Game Mechanics: Creating a Directional Sprint</li>
+              <li>Learning Java</li>
+              <li>Improving Your Listening Skills</li>
+              <li>Get Ready for Your Coding Interview</li>
+            </ul>
+
+            <h3 class="sub-h3">Top Skills</h3>
+            <div class="skill-tags">
+              <span>Higher Education Teaching</span>
+              <span>Online Teaching</span>
+              <span>Communication</span>
+              <span>C++</span>
+              <span>C# / .NET</span>
+              <span>Python</span>
+              <span>Java</span>
+              <span>Cloud Computing</span>
+              <span>Data Structures</span>
+              <span>Artificial Intelligence</span>
+              <span>Windows Server / Exchange</span>
+              <span>Fanuc Robotics &amp; GME</span>
+              <span>Electronics</span>
+            </div>
+          </div>
+
+          <div class="card lang-card">
+            <h3>Languages</h3>
+            <div class="lang-grid">
+              <div class="lang-item">
+                <div class="lang-row"><strong>English</strong><span>Native or Bilingual</span></div>
+                <div class="bar"><div class="bar-fill" style="width: 100%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-row"><strong>Estonian</strong><span>Native or Bilingual</span></div>
+                <div class="bar"><div class="bar-fill" style="width: 100%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-row"><strong>Russian</strong><span>Limited Working</span></div>
+                <div class="bar"><div class="bar-fill" style="width: 55%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-banner">
+          <div>
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Let's Connect</h2>
+            <p class="muted-sm">Open to engineering collaborations, teaching inquiries, and interesting technology challenges.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:tanelhelmik@gmail.com">tanelhelmik@gmail.com</a>
+            <a class="btn btn-ghost" href="tel:+15035457727">(503) 545-7727</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/tanelhelmik" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Tanel Helmik</span>
+      <span>&copy; 2026 Tanel Helmik &bull; Gresham, Oregon</span>
       <div class="footer-links">
+        <a href="https://helmik.page/">helmik.page</a>
+        <a href="https://intime.helmik.page/">File Copy Threaded</a>
+        <a href="https://electrical.helmik.page/">Helmik EST</a>
         <a href="https://helmik.page/privacypolicythronebreaker.html">ThroneBreaker Privacy Policy</a>
-        <a href="https://github.com/vigilantmaster" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>
